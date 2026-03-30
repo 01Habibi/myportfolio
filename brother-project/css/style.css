@@ -1,0 +1,177 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+@font-face{
+    font-family: 'bahij';
+    src: url('../fonts/Bahij+Aban-Bold.ttf') format('truetype');
+}
+@font-face{
+    font-family: 'bahij 1';
+    src:  url('../fonts/Bahij+Palatino+Sans+Arabic-Bold.ttf') format('truetype');
+}
+
+body{
+    font-family: bahij 1;
+}
+
+
+.header{
+    height: 550px;
+    background-image: url('../images/top.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: white;
+    padding-top: 45px ;
+    text-align: center;
+}
+
+.header .nav-list{
+    list-style-type: none;   
+}
+.header .nav-list .nav-item a{
+    text-decoration: none;
+    color: white;
+}
+.header .nav-list .nav-item a:hover{
+    text-decoration: none;
+    color: orange;
+    display: inline-block;
+}
+
+.header .nav-list .nav-item{
+    display: inline-block;
+    padding: 15px;
+    text-decoration: none;
+}
+
+.header .nav-list .nav-item:hover{
+    color: orange;
+}
+
+.header h1{
+    font-size: 60px;
+    font-family: bahij;
+    margin-top: 90px;
+    
+}
+
+.header h1 span{
+    color: orange;
+}
+
+.desk{
+    color: white;
+    width: 250px;
+    margin: auto;
+    height: 40px;
+    background-color: rgb(0, 0, 0,.5);
+    line-height: 40px;
+    border-radius: 20px;
+    border: 1px solid white;
+    margin-top: 20px;
+}
+
+.desk:hover{
+    color: rgb(0, 0, 0);
+    background-color: rgba(236, 226, 226 , 0.5);
+}
+
+.members{
+    text-align: center;
+    padding: 50px 30px;
+    background-color: #e9d8d8;
+}
+
+.member-list{
+    list-style-type: none;
+    padding: 25px;
+    
+}
+.member-item:hover{
+    color: #ffffff;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.myb{
+    text-shadow: 1px 1px white;
+}
+
+.member-item{
+    width: 350px;
+    display: inline-block;
+    margin: 20px;
+    box-shadow: 0 0 25px 3px #000000;
+    background-color: #ccc5c5;
+}
+
+.member-pic{
+    width: 100%;
+    height: 350PX;
+}
+
+.member-name{
+    font-size: 25px;
+    margin-top: 5px;
+}
+
+.member-bio{
+    padding: 20px;
+    text-align: justify;
+}
+
+.about{
+    height: 700px;
+    background-image: url('../images/bottom.jpg');
+    background-size: cover;
+    padding-top: 50px;
+    background-color: rgb(116, 67, 117);
+    background-blend-mode: multiply;
+    
+}
+.cercle{
+    height: 500px;
+    width: 500px;
+    background-color: rgba(167, 66, 162, 0.3);
+    margin: auto;
+    border-radius: 50%;
+    text-align: center;
+    padding: 90px 90px;
+    color: white;
+    margin-top: 35px;
+    border: .5px dashed white;
+}
+
+.cercle h2{
+    margin-top: 40px;
+    font-size: 35px;
+}
+.cercle pre{
+    margin-top: 30px;
+    font-size: 15px;  
+}
+
+.footer{
+    height: 160px;
+    background-color: rgb(71, 46, 64);text-align: center;    
+}
+.footer h2{
+    color: white;
+    text-shadow: 1px 1px 0 black;
+    padding-top: 15px ;
+}
+
+.footer .img a img{
+    height: 50px;
+    width: 50px;
+    margin-top: 30px; 
+}
+
+.footer .img a{
+    padding: 10px;
+    display: inline-block;
+}
+

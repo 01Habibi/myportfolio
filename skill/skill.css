@@ -1,0 +1,332 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: radial-gradient(blue, pink);
+}
+
+/* navigation --------------------------------------------- */
+nav{
+    position: fixed;
+    width: 100%;
+    background-color: rgba(240, 232, 232, 0.514);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1vw 8vw;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0,0.2);
+}
+nav img {
+    width: 80px;
+    cursor: pointer;
+}
+nav .navigation ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+nav .navigation ul li {
+    list-style: none;
+    margin-left: 30px;
+}
+nav .navigation ul li a{
+    text-decoration: none;
+    color: rgb(21, 21, 100);
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+nav .navigation ul li a:hover{
+    color: yellow;
+}
+/* main ----------------------------------------------------- */
+.all{
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.skill{
+    width: 500px;
+    height:300px;
+    background-color: rgb(49, 33, 92);
+    margin: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px;
+    text-align: center;
+}
+h2{
+    color: white;
+    margin-bottom: 10px;
+}
+.HTML{
+    width: 400px;
+    height: 30px;
+    background-color: rgb(219, 80, 45);
+    margin: 5px auto ;
+    animation: wi 1s linear 1;
+    text-align: center;
+    line-height: 30px;
+    font-weight: bold;
+}
+@keyframes wi{
+    0%{
+       transform: scale(0); 
+    }
+    100%{
+       transform: scale(1); 
+    }
+}
+.CSS{
+    width: 400px;
+    height: 30px;
+    background-color: rgb(155, 145, 250);
+    margin: 5px auto ;
+    animation: wi 2s ease 1;
+    text-align: center;
+    line-height: 30px;
+    font-weight: bold;
+}   
+.Bootstrap{
+    width: 400px;
+    height: 30px;
+    background-color: rgb(201, 27, 134);
+    margin: 5px auto ;
+    animation: wi 2s ease 1;
+    text-align: center;
+    line-height: 30px;
+    font-weight: bold;
+}
+.JavaScript{
+    width: 400px;
+    height: 30px;
+    background-color: rgb(247, 233, 41);
+    margin: 5px auto ;
+    animation: wi 2s ease 1;
+    text-align: center;
+    font-weight: bold;
+    line-height: 30px;
+}
+.React{
+    width: 400px;
+    height: 30px;
+    background-color: rgb(37, 106, 255);
+    margin: 5px auto ; 
+    animation: wi 2s ease 1;
+    text-align: center;
+    line-height: 30px;
+    font-weight: bold;
+}
+.lang{
+    width: 500px;
+    height:200px;
+    background-color: rgb(49, 33, 92);
+    margin: 5px 0;
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.English{
+    width: 400px;
+    height: 30px;
+    background-color: rgb(179, 243, 77);
+    margin: 5px auto ;
+    animation: wi 2s ease 1;
+    text-align: center;
+    line-height: 30px;
+    font-weight: bold;
+}
+.Persian{
+    width: 400px;
+    height: 30px;
+    background-color: rgb(21, 214, 79);
+    margin: 5px auto ;
+    animation: wi 2s ease 1;
+    text-align: center;
+    line-height: 30px;
+    font-weight: bold;
+}
+.Pashto{    
+    width: 400px;
+    height: 30px;
+    background-color: rgb(21, 255, 0);
+    margin: 5px auto ;
+    animation: wi 2s ease 1;
+    text-align: center;
+    line-height: 30px;
+    font-weight: bold;
+}
+.Gr{
+    width: 500px;
+    height:160px;
+    background-color: rgb(49, 33, 92);
+    margin: 5px 0;
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.Photoshop{
+    width: 400px;
+    height: 30px;
+    background-color: rgb(186, 170, 255);
+    margin: 5px auto ;
+    animation: wi 2s ease 1;
+    text-align: center;
+    line-height: 30px;
+    font-weight: bold;
+}
+.AI{
+    width: 400px;
+    height: 30px;
+    background-color: rgb(126, 77, 54);
+    margin: 5px auto ;
+    animation: wi 2s ease 1;
+    text-align: center;
+    line-height: 30px;
+    font-weight: bold;
+}
+.ty{
+    width: 500px;
+    height:200px;
+    background-color: rgb(49, 33, 92);
+    margin: 5px 0;
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.typing{    
+    width: 400px;
+    height: 30px;
+    background-color: rgb(47, 0, 255);
+    margin: 5px auto ;
+    animation: wi 2s ease 1;
+    text-align: center;
+    line-height: 30px;
+    font-weight: bold;
+}
+.typing1{    
+    width: 400px;
+    height: 30px;
+    background-color: rgb(187, 23, 146);
+    margin: 5px auto ;
+    animation: wi 2s ease 1;
+    text-align: center;
+    line-height: 30px;
+    font-weight: bold;
+}
+.typing2{    
+    width: 400px;
+    height: 30px;
+    background-color: rgb(251, 255, 0);
+    margin: 5px auto ;
+    animation: wi 2s ease 1;
+    text-align: center;
+    line-height: 30px;
+    font-weight: bold;
+}
+
+
+
+
+/* ------------------ footer ---------------------- */
+.footer{
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer a img{
+    width: 50px;
+    height: 50px;
+    margin-left: 10px;
+    border-radius: 5px;
+}
+/* media query-----------------------------------------s8 */
+@media (max-width:361px) {
+    nav {
+        padding: 5px 10px;
+    }
+    nav img{
+        width: 70px;
+        
+    }
+    #menu-btn{
+        display: initial;
+    }
+    #menu-close{
+        display: initial;
+        font-size: 1.3rem;
+        color: white;
+        padding: 30px 0 20px 20px;
+    }
+    nav .navigation ul {
+        position: absolute;
+        top: 0;
+        right: -220px;
+        width: 220px; background-color: white;
+        height: 100vh;
+        background: rgba(17, 20, 104, 0.45);
+        backdrop-filter: blur(4.5px);
+        border: 1px solid black;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+    nav .navigation ul.active{
+        right: 0;
+    }
+    nav .navigation ul li {
+        padding: 20px 0 20px 40px;
+        margin-left: 0;
+    }
+    nav .navigation ul li a{
+        color: white;
+    }
+    .all{
+        width: 70vw;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    
+
+
+
+
+    /* footer ------------------------------------ */
+    .footer{
+        width: 100%;
+        height: 10vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .footer a img{
+        width: 35px;
+        height: 35px;
+        margin-left: 10px;
+        border-radius: 5px;
+    }
+
+
+
+}
+

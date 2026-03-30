@@ -1,0 +1,454 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+}
+.header{
+    height: 80px;
+    background-color: #fff;
+    position: relative;
+}
+.header .left{
+    width: 50%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+}
+.header .right{
+    width: 50%;
+    height: 100%;
+    position: absolute;
+    right: 0; 
+}
+.header .left .logo{
+    width: 15%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+}
+.header .left .logo img{
+    width: 90%;
+    height: 90%;
+    display: block;
+    margin: 4px auto;
+}
+.header .left .menu ul{
+    list-style-type: none;
+}
+.header .left .menu ul li{
+    display: inline-block;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 30px 15px;
+}
+.header .left .menu ul li:hover{
+    background-color: #04aa6d;
+}
+.header .right .right ul .b:hover{
+    background-color: #0c8b5d;
+}
+.header .right .right ul .b{
+    width: 100px;
+    border: none;
+    background-color: #04aa6d;
+    font-size: 17px;
+    font-weight: bold;
+    margin: 30px 15px;
+    padding: 4px;
+    border-radius: 15px;
+}
+.header .right .right ul li:hover{
+    background-color: #04aa6d;
+}
+.header .left .menu{
+    width: 85%;
+    height: 100%;
+    right: 0;
+    position: absolute;
+    right: 0;
+}
+.header .right .right{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    right: 0;
+}
+.header .right .right .icons{
+    width: 40%;
+    height: 100%;
+    padding: 30px;
+    display: inline-block;
+    position: absolute;
+    left: 0;
+    direction: rtl;
+}
+.header .right .right .icons #a1{
+    padding: 5px 10px;
+}
+.header .right .right ul{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    right: 0;
+    list-style-type: none;
+    direction: rtl;
+}
+.header .right .right ul li{
+    display: inline-block;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 30px 25px;
+}
+.header .right .right ul li i{
+    display: inline-block;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 30px 25px;
+    float: right;
+}
+/* the first 1th section left part -------------------*/
+.section1{
+    height: 550px;
+    background-color: #282a35;
+    position: relative;
+}
+.section1 .left{
+    width: 50%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    padding-top: 100px;
+    text-align: center;
+}
+.section1 .left h1{
+    font-size: 110px;
+    font-weight: bold;
+    color: white;
+}
+.desc{
+    font-size: 19px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.btn1 , .btn2{
+    width: 200px;
+    background-color: gray;
+    margin: 20px auto;
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-size: 18px;
+}
+.btn1{
+    background-color: #04aa6d;
+    color: #fff;
+}
+.btn2{
+    background-color: #fff;
+    color: #000;
+}
+/* the first 1th section right part ---------*/
+.section1 .right{
+    width: 50%;
+    height: 100%;
+    position: absolute;
+    right: 0;
+}
+.container{
+    width: 570px;
+    height: 400px;
+    background-color: #e7e9eb;
+    margin: 70px auto;
+    border-radius: 7px;
+    padding: 25px 15px;
+}
+.code{
+    width: 540px;
+    height: 240px;
+    background-color: #fff;
+    margin: 15px auto;
+    border-left: 5px solid #04aa6d;
+    padding: 10px;
+}
+.btn3{
+    width: 200px;
+    height: 40px;
+    background-color: #04aa6d;
+    border-radius: 30px;
+    margin-top: 20px;
+    text-align: center;
+    font-weight: bold;
+    padding-top: 10px;
+    color: #fff;
+}
+.btn3:hover{
+    background-color: #0f8a5d;
+}
+.btn1:hover{
+    background-color: #0c9160;
+}
+.btn2:hover{
+    background-color: #cec0c0;
+}
+/* the second 2nd section left part of this web page */
+.section2{
+    height: 550px;
+    background-color: rgb(188, 223, 228);
+    position: relative;
+}
+.section2 .left2{
+    width: 50%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    text-align: center;
+    padding-top: 130px;
+}
+.section2 .left2 .title{
+    font-weight: bold;
+    font-size: 110px;
+    color: black;
+}
+/* the second 2nd section right part --------*/
+.section2 .right2{
+    width: 50%;
+    height: 100%;
+    position: absolute;
+    right: 0;
+}
+.section2 .right2 .container{
+    margin-top: 60px;
+    box-shadow: 0 0 10px black;
+}
+/* the third 3rd section of this web page */
+.section3{
+    height: 550px;
+    background-color: #cdec41;
+    position: relative;
+}
+/* the third 3rd section left part of this web page */
+.section3 .left3{
+    width: 50%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    text-align: center;
+}
+.section3 .right3{
+    width: 50%;
+    height: 100%;
+    position: absolute;
+    right: 0;
+}
+.section3 .left3{
+    padding-top: 130px;
+}
+.section3 .left3 .title{
+    font-size: 75px;
+    font-weight: bold;
+}
+.section3 .left3 .desc{
+    padding-top: 19px;
+}
+.section3 .left3 .btn1{
+    width: 225px;
+}
+.section3 .left3 .btn2{
+    width: 225px;
+}
+.section3 .right3 .container{
+    margin-top: 60px;
+    box-shadow: 0 0 10px black;
+}
+/* the forth section of css --------------------- */
+.section4{
+    height: 550px;
+    background-color: #282a35;
+    position: relative;
+}
+/* the forth section left part of css ------------ */
+.section4 .left4{
+    width: 50%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+}
+.section4 .left4 .l1{
+    width: 90%;
+    height: 43%;
+    background-color: rgb(231, 129, 226);
+    position: absolute; 
+    top: 0;
+    margin: 25px 30px;
+}
+.section4 .left4 .l1:hover{
+    background-color: rgb(148, 102, 146);
+}
+.section4 .left4 .l1{
+    text-align: center;
+    padding: 70px;
+}
+.section4 .left4 .l1 .title1{
+    font-weight: bold;
+    font-size: 48px;
+}
+.section4 .left4 .l1 .desc1{
+    font-weight: bold;
+    font-size: 17px;
+}
+.section4 .left4 .l1 .btn5{
+    width: 150px;
+    background-color: black;
+    border: none;
+    border-radius: 18px;
+    padding: 8px;
+    color: white;
+    margin-top: 15px;
+    font-weight: bold;
+}
+.section4 .left4 .l1 .btn5:hover{
+    background-color: rgb(255, 255, 255);
+    color: black;
+}
+/* the fort 4th section left 2 part*/
+.section4 .left4 .l2{
+    width: 90%;
+    height: 43%;
+    background-color: rgb(227, 229, 235);
+    position: absolute; 
+    bottom: 0;
+    margin: 25px 30px;
+}
+.section4 .left4 .l2:hover{
+    background-color: rgb(170, 177, 197);
+}
+.section4 .left4 .l2{
+    padding: 70px;
+    text-align: center;
+    font-weight: bold;
+}
+.section4 .left4 .l2 .title1{
+    font-size: 48px;
+}
+/* the 4th section left 1 part  ------------------*/
+.section4 .right4{
+    width: 50%;
+    height: 100%;
+    position: absolute;
+    right: 0;
+}
+.section4 .right4 .r1{
+    width: 90%;
+    height: 43%;
+    background-color: rgb(92, 160, 187);
+    position: absolute; 
+    top: 0;
+    margin: 25px 30px;
+}
+.section4 .right4 .r1:hover{
+    background-color: rgb(139, 195, 218);
+}
+/* the 4th section left 2 part  ------------------*/
+.section4 .right4 .r2{
+    width: 90%;
+    height: 43%;
+    background-color: rgb(124, 115, 124);
+    position: absolute; 
+    bottom: 0;
+    margin: 25px 30px;
+}
+.section4 .right4 .r2:hover{
+    background-color: rgb(190, 178, 190); 
+}
+.section4 .left4 .l2 .btn5{
+    width: 150px;
+    background-color: black;
+    border: none;
+    border-radius: 18px;
+    padding: 8px;
+    color: white;
+    margin-top: 15px;
+    font-weight: bold;
+}
+.section4 .left4 .l2 .btn5:hover{
+    background-color: rgb(255, 255, 255);
+    color: #000000;
+}
+/* the 4th section right 1 part -----------------------------*/
+.section4 .right4 .r1{
+    padding: 70px;
+    text-align: center;
+    font-weight: bold;
+}
+.section4 .right4 .r1 .title1{
+    font-size: 48px;
+}
+.section4 .right4 .r1 .btn5{
+    width: 150px;
+    background-color: black;
+    border: none;
+    border-radius: 18px;
+    padding: 8px;
+    color: white;
+    margin-top: 15px;
+    font-weight: bold;
+}
+.section4 .right4 .r1 .btn5:hover{
+    background-color: rgb(255, 255, 255);
+    color: #000000;
+}
+/* the 4th section right 2 part -----------------*/
+.section4 .right4 .r2{
+    padding: 70px;
+    text-align: center;
+    font-weight: bold;
+}
+.section4 .right4 .r2 .title1{
+    font-size: 48px;
+}
+.section4 .right4 .r2 .btn5{
+    width: 150px;
+    background-color: black;
+    border: none;
+    border-radius: 18px;
+    padding: 8px;
+    color: white;
+    margin-top: 15px;
+    font-weight: bold;
+}
+.section4 .right4 .r2 .btn5:hover{
+    background-color: rgb(255, 255, 255);
+    color: #000000;
+}
+
+footer{
+    height: 550px;
+    width: 100%;
+    position: absolute;
+    background-color: pink;
+}
+.img{
+   width: 50%;
+   height: 100%;
+   position: absolute;
+   right: 0;
+}
+.img img{
+    width: 60%;
+    height: 60%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 18% auto;
+    display: block;
+    box-shadow: 0 0 15px black;
+}
+.bio{
+    width: 50%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    background-color: blue;
+    text-align: center;
+}

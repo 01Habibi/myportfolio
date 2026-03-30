@@ -1,0 +1,53 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: lightslategray;
+    box-sizing: border-box;
+}
+.snow{
+    position: relative;
+    height: 20px;
+    width: 20px;
+    background-color: black;
+    margin: auto;
+    margin-top: 50px;
+    border-radius: 50%;
+    box-shadow: 40px 0 0  black,
+    
+    22px 30px 0 -4px orange,
+
+    12px 45px 0 -8px black,
+    17px 46px 0 -8px black,
+    23px 47px 0 -8px black,
+    28px 46px 0 -8px black,
+    33px 45px 0 -8px black,
+
+    
+    20px 90px 0 -3px black,
+    20px 120px 0 -3px black,
+    20px 150px 0 -3px black,
+    20px 18px 0 30px white,
+    20px 18px 5px 31px black,
+    20px 110px 0 60px white,
+    20px 110px 5px 60px rgb(0, 0, 0),
+    20px 320px 0px 180px rgb(146, 122, 14);
+}
+/* text ---------------------------------------------------------------- */
+.pr{
+    position: absolute;
+    top: 300px;
+    color: white;
+    font-size: 20px;
+    text-shadow: 1px 0 black;
+}
+
+
+
+
+
+
+
+

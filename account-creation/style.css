@@ -1,0 +1,46 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: linear-gradient(to right , rgb(66, 13, 150), yellow);
+    background-size: 300% 300%;
+    animation: bgcolor 4s ease-in-out infinite;
+}
+@keyframes bgcolor {
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 50% 100%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+form{
+    width: 400px;
+    background-color: rgba(242, 242, 242, .3);
+    margin: 100px auto;
+    border: 2px dashed black;
+    border-color: white white black wheat;
+    border-radius: 10px;
+    padding: 20px;
+    font-size: 20px;
+}
+input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 0;
+}
+input[type="button"]{
+    background-color: #aaa5a5;
+    border: 0;
+}
+input[type="submit"]:hover{
+    background-color: #fffdfd;
+    font-weight: bold;
+}
+

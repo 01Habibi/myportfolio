@@ -1,0 +1,77 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+/* navigation ------------------------------------------------------- */
+nav{
+    position: fixed;
+    width: 100%;
+    background-color: rgba(240, 232, 232, 0.5);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1vw 8vw;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0,0.2);
+}
+nav img {
+    width: 80px;
+    cursor: pointer;
+}
+nav .navigation ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+nav .navigation ul li {
+    list-style: none;
+    margin-left: 30px;
+}
+nav .navigation ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+nav .navigation ul li a:hover{
+    color: yellow;
+}
+
+hr{
+    margin: 20px 0;
+}
+/* main ------------------------------------------------ */
+.main{
+    display: flex;
+    justify-content: space-between;
+}
+.show{
+    height: 70vh;
+    width: 100vw;
+    border: 2px solid rgb(0, 0, 0);
+    box-shadow: 0 0 10px 5px rgb(255, 255, 255);
+    margin-top: 100px;
+}
+
+
+/* footer -------------------------------- */
+
+.footer{
+    width: 100vw;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to top,rgba(0, 0, 0, .5),white);
+}
+
+.footer a img{
+    width: 50px;
+    height: 50px;
+    margin-left: 10px;
+    border-radius: 5px;
+}
